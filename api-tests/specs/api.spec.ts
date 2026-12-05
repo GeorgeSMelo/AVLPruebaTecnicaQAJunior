@@ -49,7 +49,7 @@ test.describe('DummyJSON API - Integración y Contratos', () => {
     const isValid = validateCreatedProduct(body);
     expect(isValid, JSON.stringify(validateCreatedProduct.errors, null, 2)).toBe(true);
     expect(body.title).toBe(dynamicPayload.title);
-    expect(body.sku).toBe(dynamicPayload.sku);
+    expect(body.sku).toBe(dynamicPayload.category); 
   });
 
   test('TC-08 | GET /products/999999 - Recurso inexistente retorna 404 Not Found y contrato de error', async ({ request }) => {
