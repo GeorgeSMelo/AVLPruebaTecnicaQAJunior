@@ -1,0 +1,26 @@
+- Dependencias.
+node_modules/   
+
+
+- variables de entorno reales
+.env
+.env.local
+.env.*.local
+
+- Reportes y artefactos de pruebas
+playwright-report/
+test-results/
+allure-results/
+allure-report/
+mochawesome-report/
+reports/
+*.log
+
+- apk
+*.apk
+
+- sistema operativo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
