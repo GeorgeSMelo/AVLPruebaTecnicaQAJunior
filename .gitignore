@@ -14,6 +14,8 @@ allure-results/
 allure-report/
 mochawesome-report/
 reports/
+screenshots/
+videos/
 *.log
 
 - apk
