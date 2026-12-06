@@ -8,7 +8,14 @@
     "esModuleInterop": true,
     "resolveJsonModule": true,
     "skipLibCheck": true,
-    "forceConsistentCasingInFileNames": true
+    "forceConsistentCasingInFileNames": true,
+    "types": [
+      "node",
+      "mocha",
+      "@wdio/globals/types",
+      "expect-webdriverio",
+      "@wdio/mocha-framework"
+    ]
   },
-  "include": ["api-tests/**/*.ts", "playwright.config.ts"]
+  "include": ["api-tests/**/*.ts", "playwright.config.ts","mobile-tests/**/*.ts", "wdio.conf.ts"]
 }

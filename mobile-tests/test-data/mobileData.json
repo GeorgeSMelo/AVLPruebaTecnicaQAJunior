@@ -1,0 +1,20 @@
+{
+  "appPackage": "com.saucelabs.mydemoapp.rn",
+  "users": {
+    "valid": {
+      "username": "bob@example.com",
+      "password": "10203040"
+    },
+    "invalid": {
+      "username": "usuario.invalido@example.com",
+      "password": "claveIncorrecta123"
+    }
+  },
+  "messages": {
+    "invalidCredentials": "Provided credentials do not match any user in this service."
+  },
+  "product": {
+    "name": "Sauce Labs Backpack",
+    "expectedPrice": "$29.99"
+  }
+}
