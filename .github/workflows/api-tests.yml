@@ -27,8 +27,8 @@ jobs:
         env:
           API_BASE_URL: https://dummyjson.com
           API_TIMEOUT_MS: 1500
-          API_AUTH_USERNAME: emilys
-          API_AUTH_PASSWORD: emilyspass
+          API_AUTH_USERNAME: PruebaAVL
+          API_AUTH_PASSWORD: 123456
         run: npm run test:api
 
       - name: Upload Playwright HTML Report

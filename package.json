@@ -6,7 +6,8 @@
   "scripts": {
     "test:api": "playwright test",
     "report:api": "playwright show-report",
-    "test:mobile": "wdio run ./wdio.conf.ts"
+    "test:mobile": "wdio run ./wdio.conf.ts",
+    "test:events": "playwright test --config=playwright.events.config.ts"
   },
   "repository": {
     "type": "git",
@@ -35,6 +36,7 @@
     "appium-uiautomator2-driver": "^8.7.3",
     "dotenv": "^18.0.10",
     "expect-webdriverio": "^8.0.0",
+    "kafkajs": "^2.2.4",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }
