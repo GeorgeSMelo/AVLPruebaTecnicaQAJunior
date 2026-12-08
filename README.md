@@ -100,3 +100,8 @@ Get-Item .\mobile-tests\apps\Android-MyDemoAppRN.apk | Select-Object Name, Lengt
    - **WebdriverIO v9 y Mocha:** Framework principal de ejecucion, aserciones y estructura BDD para la suite movil.
    - **KafkaJS:** Cliente de Apache Kafka para Node.js usado para administrar el topico gps-raw-events, producir el evento de telemetria y consumirlo en la prueba TC-11.
    - **Dotenv:** Utilizada para cargar las variables de configuracion desde .env sin exponer rutas locales ni credenciales en el repositorio.
+
+7. **Sustentacion Tecnica:**
+   - a continuacion dejare el link del video donde se deja envidenciado la parte de la sustentación tecnica:
+   "https://youtu.be/V7zTVbz5W2E"
+   
